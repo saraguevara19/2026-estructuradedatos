@@ -61,13 +61,13 @@ class Program
         Console.WriteLine("\nPresiona ENTER para continuar...");
         Console.ReadLine();
     }
-
+#region 1.cola circular
     // ==================================================
     // MENU DE COLA CIRCULAR
     // ==================================================
 
     static void MenuCola(ColaCircular cola)
-
+// 3 aplicaciones :carga de videoplanificacion de procesos,cola de imprencion compartida
     {
         int op;
         do
@@ -110,13 +110,14 @@ class Program
 
         } while (op != 5);
     }
-
+#endregion
+#region 2. bicola
     // ==================================================
     // MENU DE BICOLA
     // ==================================================
 
     static void MenuBicola(Bicola bicola)
-    {
+    {//historial de navegacion
         int op;
         do
         {
@@ -162,7 +163,7 @@ class Program
 
         } while (op != 7);
     }
-
+#endregion
     // ==================================================
     // MENU DE LISTA DOBLEMENTE ENLAZADA
     // ==================================================
